@@ -1,0 +1,8 @@
+jail_type,number_of_jails,capacity,inmates,occupancy_rate_pct
+Central Jail,152,200133,235230,117.5
+District Jail,436,183170,219725,120.0
+Sub-Jail,551,44364,36614,82.5
+Special Jail,47,9325,7935,85.1
+Open Jail,103,8054,4657,57.8
+Women Jail,34,7061,4261,60.3
+Borstal School,8,1099,346,31.5

@@ -1,0 +1,19 @@
+{
+  "cities_in_extract": 16,
+  "source_rows": 32,
+  "pedestrian_deaths_selected_cities": 549,
+  "bicycle_deaths_selected_cities": 111,
+  "combined_selected_deaths": 660,
+  "highest_combined_city": "Bengaluru",
+  "highest_combined_count": 168,
+  "highest_pedestrian_city": "Bengaluru",
+  "highest_pedestrian_count": 163,
+  "highest_bicycle_city": "Ludhiana",
+  "highest_bicycle_count": 45,
+  "pearson_r": 0.34138958886792387,
+  "pearson_p_value": 0.19563532701499703,
+  "paired_ttest_p_value": 0.018068684364392972,
+  "model_test_mae": 58.42274057539682,
+  "model_test_r2": -0.5972331719114521,
+  "note": "2020 aggregated counts from a 16-city Kaggle-derived excerpt; not per-capita risk or crash-level data."
+}

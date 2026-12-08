@@ -1,0 +1,18 @@
+{
+  "state_ut_count": 36,
+  "national_occupancy_rate_2024_pct": 112.2,
+  "national_inmates_2024": 509012,
+  "national_undertrials_2024": 368883,
+  "undertrial_share_of_inmates_pct": 72.47,
+  "states_ut_above_capacity": 19,
+  "highest_occupancy_state_ut": "DELHI",
+  "highest_occupancy_rate_pct": 194.6,
+  "largest_undertrial_population_state_ut": "UTTAR PRADESH",
+  "largest_undertrial_population": 59194,
+  "undertrials_detained_more_than_5_years": 8886,
+  "pearson_r_occupancy_undertrial_share": -0.17868790252270003,
+  "pearson_p_value": 0.29708189165493076,
+  "model_test_mae": 12.729684892895257,
+  "model_test_r2": 0.20755433404329415,
+  "note": "Descriptive analysis of NCRB 2024 data; model is illustrative and not suitable for policy prediction."
+}
